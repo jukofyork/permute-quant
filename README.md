@@ -308,4 +308,4 @@ The tool includes validation that:
 
 ## License
 
-See repository LICENSE file.
+Apache 2.0 License - See [LICENSE](LICENSE) for details
