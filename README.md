@@ -1,3 +1,19 @@
+***EDIT (30/11/26):***
+
+Found the following 3 papers that already explore this idea, so linking here in case I ever come back to this:
+
+[DuQuant: Distributing Outliers via Dual Transformation Makes Stronger Quantized LLMs](https://arxiv.org/abs/2406.01721v2)
+
+[DuQuant++: Fine-grained Rotation Enhances Microscaling FP4 Quantization](https://arxiv.org/abs/2604.17789v2)
+
+[PermuQuant: Lowering Per-Group Quantization Error by Reordering Channels for Diffusion Models](https://arxiv.org/abs/2605.09503)
+
+Also found this paper from 2019 that isn't about permutations, but duplication of `up/gate/down` triplets and very easy to test in llama.cpp in future:
+
+[Improving Neural Network Quantization without Retraining using Outlier Channel Splitting](https://arxiv.org/abs/1901.09504)
+
+---
+
 # GGUF Importance Matrix Permutation Optimizer
 
 Optimizes the ordering of MLP (Multi-Layer Perceptron) weights in transformer models to minimize variance within quantization blocks. This leads to better quantized model quality when using llama.cpp's imatrix-based quantization.
